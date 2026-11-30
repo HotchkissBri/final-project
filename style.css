@@ -559,6 +559,8 @@ QUALITY WORK ↓
 
 .quality__img {
     z-index: 1;
+    position: relative;
+    width: 100%
 }
 
 .quality__grid {
@@ -573,6 +575,16 @@ QUALITY WORK ↓
     color: rgba(100, 21, 255, var(--tw-text-opacity));
     z-index: 0;
     display: block;
+}
+
+.step {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 32px;
+}
+
+.step__description {
+    margin-left: 24px;
 }
 
 
@@ -630,7 +642,7 @@ STEPS ↓
     left: 50%;
     transform: translateX(-50%);
     opacity: 0.8;
-    z-index: -10;
+    z-index: 0;
     color: rgb(100, 21, 255);
     fill: currentColor;
 }
@@ -676,6 +688,13 @@ STEPS ↓
 .steps__img--wrapper {
     display: flex;
     position: relative;
+}
+
+.steps__grid {
+    width: 160px;
+    height: 160px;
+    bottom: -40px;
+    opacity: 0.15;
 }
 /* 
 
@@ -882,12 +901,13 @@ section {
     padding-top: 0.5rem;
     text-align: center;
     color: rgb(26 32 44);
-    box-shadow: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba (0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
+    box-shadow: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
 }
 
 .plan:nth-child(1) .plan__stripe, .plan:nth-child(1) .plan__button {
     color: #f7fafc;
-    background: linear-gradient (115deg, rgb(56 178, 172) 0%, rgb(129, 230, 217) 100%);
+    background: linear-gradient(
+        115deg, rgb(56, 178, 172) 0%, rgb(129, 230, 217) 100%);
 }
 
 .plan__stripe {
@@ -979,9 +999,9 @@ section {
 }
 
 .plan:nth-child(2) {
-    background: linear-gradient (
+    background: linear-gradient(
         135deg, 
-        rgb (76, 81, 191) 0%, 
+        rgb(76, 81, 191) 0%, 
         rgb(102, 126, 234) 100%);
 }
 
@@ -1006,7 +1026,7 @@ section {
 
 .plan:nth-child(3) .plan__stripe, .plan:nth-child(3) .plan__button {
     color: #f7fafc;
-    background: linear-gradient (
+    background: linear-gradient(
         115deg,
         rgb(245, 101, 101) 0%,
         rgb(254, 178, 178) 100%);
@@ -1038,10 +1058,20 @@ TESTIMONIALS ↓
 
 #testimonials .row {
     display: flex;
+    flex-direction: column;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1280px;
+    align-items: center;
+    justify-content: space-between;
 }
 
 .container {
     padding: 96px 0;
+}
+
+#testimonials .container {
+    display: flex;
 }
 
 #testimonials .row {
@@ -1051,6 +1081,7 @@ TESTIMONIALS ↓
     display: flex;
     align-items: center;
     justify-content: space-between;
+    text-align: center;
 }
 
 .row {
@@ -1090,10 +1121,19 @@ TESTIMONIALS ↓
 
 .fas {
     font-weight: 900;
+    -webkit-font-smoothing: antialiased;
+    display: var(--fa-display,inline-block);
+    font-style: normal;
+    font-variant: normal;
+    line-height: 1;
+    text-rendering: auto;
 }
 
 .fa-star {
-    --fa: "/f005";
+    --fa: "\f005";
+    color: rgb(246 173 85);
+    height: 1.25rem;
+    width: 1.25rem;
 }
 
 .fas {
@@ -1108,6 +1148,12 @@ TESTIMONIALS ↓
     font-weight: 700;
 }
 
+.testimonials__description {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
 .testimonial__para {
     margin-top: 1rem;
     margin-bottom: 2rem;
@@ -1119,12 +1165,15 @@ TESTIMONIALS ↓
 
 .testimonial__bottom {
     display: flex;
-    justify-content: space-between
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
 }
 
 .testimonial__profile {
     display: flex;
     align-items: center;
+    text-align: center;
 }
 
 .testimonial__img {
@@ -1538,7 +1587,6 @@ MOBILE RESPONSIVENESS ↓
     #steps .row,
     #testimonials .row {
         flex-direction: column;
-        align-items: center;
     }
     #pricing .row {
         margin-top: 40px;
