@@ -260,7 +260,6 @@ header .row {
     flex-direction: column;
     align-items: center;
     width: 100;
-    min-width: 512px;
     margin: 0 auto;
     max-width: 600px;
 }
@@ -513,7 +512,7 @@ QUALITY WORK ↓
 
 .quality__description,
 .quality__img--wrapper {
-    width: 50%;
+    width: 100%;
 }
 
 #quality .btn {
@@ -665,7 +664,7 @@ STEPS ↓
 }
 
 .steps__description, .steps__img--wrapper {
-    width: 50%;
+    width: 100%;
 }
 
 .step__number {
@@ -736,7 +735,7 @@ VALUES ↓
 
 .values__description,
 .values__img {
-    width: 50%
+    width: 100%
 }
 
 .values__description {
@@ -1732,6 +1731,10 @@ MOBILE RESPONSIVENESS ↓
 }
 
 @media(max-width: 768px) {
+    .feature {
+        width: 100%;
+    }
+
     #quality .row,
     #values .row {
         flex-direction: column-reverse;
