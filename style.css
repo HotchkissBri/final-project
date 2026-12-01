@@ -145,7 +145,7 @@ nav {
 
 
 .btn__menu {
-    display: block;
+    display: none;
     background: transparent;
     border: none;
     transition: all 300ms ease;
@@ -248,7 +248,7 @@ header {
 }
 
 
-header.row {
+header .row {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -263,6 +263,10 @@ header.row {
     min-width: 512px;
     margin: 0 auto;
     max-width: 600px;
+}
+
+.haeder__description img {
+    width: 80%;
 }
 
 .header__description--para {
@@ -344,6 +348,10 @@ button {
     box-sizing: border-box;
 }
 
+.header__img--wrapper img {
+    width: 100%;
+}
+
 .header__img {
     max-width: 512px;
     width: 100%;
@@ -359,6 +367,10 @@ button {
     margin-top: 80px;
     font-size: 12px;
     font-weight: 700;
+}
+
+img {
+    width: 100%;
 }
 
 .header__customers {
@@ -1394,6 +1406,7 @@ footer {
     margin-top: -48px;
     display: flex;
     flex-wrap: wrap;
+    justify-content: space-between;
 }
 
 .footer__column {
@@ -1414,6 +1427,12 @@ footer {
     margin-top: 24px;
 }
 
+.footer__socials {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
 .footer__column--link {
     color: #f7fafc;
     font-size: 14px;
@@ -1421,18 +1440,23 @@ footer {
     font-weight: 500;
     position: relative;
     cursor: pointer;
+    margin-bottom: 4px;
 }
 
 .footer__column--link::after {
     content: "";
     position: absolute;
     left: 0;
-    bottom: -6px;
+    bottom: -2px;
     height: 2px;
     width: 100%;
     background: #fff;
     transition: all 300ms ease;
     opacity: 0;
+}
+
+.footer__column--link:hover::after {
+    opacity: 1;
 }
 
 .footer__logo {
